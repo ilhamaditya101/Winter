@@ -1,0 +1,13 @@
+name: WinterPlugin
+version: '1.0.0'
+main: com.winterplugin.WinterPlugin
+api-version: '1.20'
+description: Paksa salju turun di semua biome
+commands:
+  winter:
+    description: Atur mode winter
+    usage: /winter <on|off|infinite on|infinite off>
+    permission: winter.admin
+permissions:
+  winter.admin:
+    default: op
