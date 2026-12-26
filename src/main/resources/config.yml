@@ -1,0 +1,10 @@
+# Disimpan otomatis oleh command /winter (tetap berlaku setelah restart)
+winter: false
+infinite: false
+
+# Salju di tanah
+snow:
+  max-layers: 1   # tebal maksimum (1-8)
+  speed: 1        # makin besar, tanah makin cepat tertutup
+  radius: 6       # jarak dari player, dalam chunk
+  freeze-water: true   # air permukaan jadi es
